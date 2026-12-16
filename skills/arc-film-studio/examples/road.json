@@ -1,0 +1,62 @@
+{
+  "title": "山路初晴 · First Light",
+  "fps": 24, "seconds": 16, "loop": true, "target_y": 0.52, "grain": 1.0,
+  "scenes": [
+    {
+      "id": "ridge", "asset": "assets/ridge.mp4",
+      "subject": "晨光中的雪脊", "edge": "山脊亮边从中央向两侧下降",
+      "light": "清晨侧逆光，天空灰蓝", "action": "一阵风从左往右卷走脊顶的雪粉，连续拍满 4.5 秒",
+      "source": "待替换 · 雪山环境视频及授权记录",
+      "detail_en": "One continuous 4.5-second take of a backlit snowy ridge. Wind carries fine crystals from left to right."
+    },
+    {
+      "id": "roof", "asset": "assets/roof.mp4",
+      "subject": "旅行车车顶与后侧窗交界", "edge": "车顶延续雪脊的亮边，保留后柱和窗线",
+      "material": "冷银色金属漆和深色玻璃", "action": "日光倒影沿车顶向右掠过，窗框保持刚性",
+      "source": "待替换 · 已核车型的车顶实拍",
+      "detail_en": "Light travels to the right along a silver roofline. Keep the rear quarter window and rigid bodywork in view."
+    },
+    {
+      "id": "wheel", "asset": "assets/wheel.mp4",
+      "subject": "右前轮与轮眉", "edge": "以静止的轮眉上沿衔接车顶",
+      "action": "车辆向右，轮辋顺时针转，卡钳相对车身不移动",
+      "source": "待替换 · 轮拱实拍",
+      "detail_en": "Right front wheel in profile, moving right. The rim turns clockwise while the brake caliper stays fixed relative to the body."
+    },
+    {
+      "id": "turn", "asset": "assets/turn.mp4",
+      "subject": "俯拍积雪山路", "edge": "弯道内沿对齐轮眉",
+      "action": "车辆沿弯道驶向右方，车身方向跟随道路切线，后方留下两道车辙",
+      "source": "待替换 · 获许可的俯拍镜头",
+      "detail_en": "Top-down view of a snowy bend. The car tracks the curve to the right, leaving two continuous tire tracks."
+    },
+    {
+      "id": "tracking", "asset": "assets/tracking.mp4",
+      "subject": "车辆完整侧影", "edge": "侧面远山与车顶形成两条平行浅弧",
+      "action": "摄影车与车身等速，前后轮先后碾过同一条雪带，完整保留四秒",
+      "source": "待替换 · 连续侧跟车视频",
+      "detail_en": "Unbroken four-second side tracking shot. Match the car speed as the front and rear wheels pass the same strip of snow in sequence."
+    },
+    {
+      "id": "valley", "asset": "assets/valley.jpg", "crest": 0.49,
+      "subject": "山谷尽头的雪线", "edge": "积雪边缘的弧度越来越接近开场山脊",
+      "action": "围绕雪线轻推，保留近处车辙，画面内不出现运动中的汽车",
+      "source": "待替换 · 获授权的山谷静帧",
+      "detail_en": "A restrained push towards the snowy edge of a quiet valley. Two tracks remain in the foreground, no moving vehicle."
+    }
+  ],
+  "shots": [
+    {"scene": "ridge", "frames": 48},
+    {"scene": "roof", "frames": 36},
+    {"scene": "wheel", "frames": 36},
+    {"scene": "turn", "frames": 60},
+    {"scene": "tracking", "frames": 96},
+    {"scene": "valley", "frames": 48},
+    {"scene": "ridge", "frames": 60}
+  ],
+  "titles": [
+    {"start": 6, "end": 45, "text": "山路初晴", "sub": "FIRST LIGHT", "style": "ink"},
+    {"start": 52, "end": 112, "text": "沿着光走", "style": "arc", "size": 0.065},
+    {"start": 333, "end": 375, "text": "前方见", "sub": "SEE YOU AHEAD", "style": "ink"}
+  ]
+}

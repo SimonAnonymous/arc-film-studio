@@ -1,0 +1,618 @@
+{
+  "title": "潮生港",
+  "fps": 25,
+  "seconds": 20.08,
+  "loop": true,
+  "target_y": 0.52,
+  "units": [
+    {
+      "id": "crescent",
+      "name": "月牙堤",
+      "source": "虚构滨海城市「潮生港」的取景分区，非真实地理资料"
+    },
+    {
+      "id": "market",
+      "name": "鲜鱼埠",
+      "source": "虚构滨海城市「潮生港」的取景分区，非真实地理资料"
+    },
+    {
+      "id": "sail",
+      "name": "桅杆巷",
+      "source": "虚构滨海城市「潮生港」的取景分区，非真实地理资料"
+    },
+    {
+      "id": "salt",
+      "name": "盐风田",
+      "source": "虚构滨海城市「潮生港」的取景分区，非真实地理资料"
+    },
+    {
+      "id": "isle",
+      "name": "螺灯岛",
+      "source": "虚构滨海城市「潮生港」的取景分区，非真实地理资料"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "ferry",
+      "unit": "crescent",
+      "asset": "assets/ferry.mp4",
+      "subject": "清晨俯瞰月牙堤和一艘橙顶渡船",
+      "edge": "青黑石堤向海里拱出一弯细长的月牙",
+      "action": "渡船沿堤外侧匀速向右划出白色尾流，六秒内不离画",
+      "detail_en": "At dawn an orange-roofed ferry glides right along a crescent seawall. Hold the overhead shot for six seconds as a white wake trails behind.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "breaker",
+      "unit": "crescent",
+      "asset": "assets/breaker.mp4",
+      "subject": "贴水看青白色的浅滩涌浪",
+      "edge": "半透的浪脊横贯画面",
+      "action": "泡沫沿浪尖从左向右依次破开",
+      "detail_en": "At water level, white foam breaks from left to right across the translucent crest of a pale green swell.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "limpet",
+      "unit": "crescent",
+      "asset": "assets/limpet.mp4",
+      "subject": "潮间带岩石上的一枚帽贝",
+      "edge": "褐色贝壳的顶面有一圈圈生长纹",
+      "action": "一滴海水顺隆起的壳纹滑下",
+      "detail_en": "A seawater bead slides down the ridged brown dome of a limpet shell on an intertidal rock.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "buoy",
+      "unit": "crescent",
+      "asset": "assets/buoy.mp4",
+      "subject": "褪色朱红的系泊浮球",
+      "edge": "浮球的上缘沾着一圈细小盐粒",
+      "action": "浮球随余浪轻轻上浮",
+      "detail_en": "A faded vermilion mooring buoy lifts on the swell, salt crystals catching the light along its round upper edge.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "bell",
+      "unit": "market",
+      "asset": "assets/bell.mp4",
+      "subject": "开市的黄铜手铃",
+      "edge": "仰看钟肩的锤纹曲面",
+      "action": "木槌从画侧敲在铃身上随即弹开",
+      "detail_en": "A wooden striker taps the curved shoulder of a hammered brass market bell and rebounds.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "net",
+      "unit": "market",
+      "asset": "assets/net.mp4",
+      "subject": "吊臂下鼓起的青绿鱼网",
+      "edge": "蓝白浮子沿鱼获撑起的网包排成拱形",
+      "action": "细水从网结向下漏成珠串",
+      "detail_en": "Water drains in strings of droplets from a bulging green net with blue and white floats tracing the top.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "mackerel",
+      "unit": "market",
+      "asset": "assets/mackerel.mp4",
+      "subject": "鱼筐里一尾银蓝色鲭鱼的近景",
+      "edge": "深色虎斑沿圆润的鱼背展开",
+      "action": "一粒碎冰顺湿润的鱼鳞滚下",
+      "detail_en": "An ice chip slides down the striped blue and silver curve of a mackerel's back in a fish basket.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "crab",
+      "unit": "market",
+      "asset": "assets/crab.mp4",
+      "subject": "浅水池中的青蟹",
+      "edge": "湿亮蟹壳的弧顶泛着墨绿",
+      "action": "一只眼柄从壳沿轻轻探起",
+      "detail_en": "A mud crab raises one stalked eye just above its glossy green carapace in a shallow pool.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "scale",
+      "unit": "market",
+      "asset": "assets/scale.mp4",
+      "subject": "鱼摊上的老式机械台秤",
+      "edge": "搪瓷表盘外侧的金属包边构成圆肩",
+      "action": "红指针在弧顶下方回摆半格，刻度只留短线",
+      "detail_en": "A red needle settles under the domed chrome rim of an enamel market scale. Use unnumbered tick marks.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "broth",
+      "unit": "market",
+      "asset": "assets/broth.mp4",
+      "subject": "早摊上一碗蛤蜊清汤",
+      "edge": "侧逆光勾出粗陶碗远侧的外沿",
+      "action": "一缕热汽贴着碗边向右飘散",
+      "detail_en": "A wisp of steam drifts right just above the backlit far rim of a stoneware bowl of clam broth.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "rib",
+      "unit": "sail",
+      "asset": "assets/rib.mp4",
+      "subject": "船棚里倒扣的小木船",
+      "edge": "一根浅色船肋跨过深色舱板",
+      "action": "木匠沿船肋向右推过一块砂布",
+      "detail_en": "A shipwright moves a sanding cloth right along a pale rib arching over the dark planks of an upturned dinghy.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "shaving",
+      "unit": "sail",
+      "asset": "assets/shaving.mp4",
+      "subject": "工作台上卷起的松木刨花",
+      "edge": "薄刨花的外圈透出蜂蜜色",
+      "action": "一根新刨出的薄条向内卷紧",
+      "detail_en": "A freshly cut pine shaving curls inward on the bench, its honey-colored outer loop glowing in the light.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "varnish",
+      "unit": "sail",
+      "asset": "assets/varnish.mp4",
+      "subject": "正在上清漆的柚木舷边",
+      "edge": "弯曲的舷板顶面露出细密木眼",
+      "action": "扁刷轻扫过弧顶，留下一道湿亮的漆面",
+      "detail_en": "A flat brush leaves a glossy wet stripe across the fine pores of a rounded teak gunwale.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "hawser",
+      "unit": "sail",
+      "asset": "assets/hawser.mp4",
+      "subject": "绞盘上浸过海水的麻缆",
+      "edge": "几圈粗捻绳股叠成圆顶",
+      "action": "绞盘带动麻缆贴着圆顶向右走",
+      "detail_en": "A turning capstan draws wet hemp rope to the right across a crown of tightly packed coils.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "sheave",
+      "unit": "sail",
+      "asset": "assets/sheave.mp4",
+      "subject": "桅杆顶端的黄铜滑轮",
+      "edge": "轮缘窄槽里嵌着深蓝升帆索",
+      "action": "绳索拖着滑轮顺时针转过一个铆钉的间距",
+      "detail_en": "A navy halyard turns a brass masthead pulley clockwise by one rivet along its grooved rim.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "stitch",
+      "unit": "sail",
+      "asset": "assets/stitch.mp4",
+      "subject": "绣帆台上的靛蓝帆布",
+      "edge": "折起的厚布边在逆光下拱成小丘",
+      "action": "一根米白蜡线在针孔处被手指拉紧",
+      "detail_en": "Fingers draw an ivory waxed thread taut through a raised fold of backlit indigo sailcloth.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "sail",
+      "unit": "sail",
+      "asset": "assets/sail.mp4",
+      "subject": "仰拍出港小帆船的三角帆局部",
+      "edge": "迎风鼓胀的帆腹外沿横过晴空",
+      "action": "风从左向右抚平一道褶皱",
+      "detail_en": "A gust smooths a crease from left to right across the billowing edge of a sail against clear sky.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "inlet",
+      "unit": "salt",
+      "asset": "assets/inlet.mp4",
+      "subject": "俯瞰盐田的引水渠",
+      "edge": "一条细长沙堤把水道拢成弓形",
+      "action": "涨潮的水头沿堤脚向右推进",
+      "detail_en": "From above, a tide front moves right along the foot of a bowed sandbank in a salt-pan inlet.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "sluice",
+      "unit": "salt",
+      "asset": "assets/sluice.mp4",
+      "subject": "铸铁闸门的红色手轮",
+      "edge": "油漆斑驳的外圈衬着水面",
+      "action": "沾盐的手掌推动轮圈转动一小段",
+      "detail_en": "A salt-streaked palm turns the chipped red rim of an iron sluice wheel against the water.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "wheel",
+      "unit": "salt",
+      "asset": "assets/wheel.mp4",
+      "subject": "浅水处的竹制提水轮",
+      "edge": "一排小竹筒沿木轮上缘相接",
+      "action": "转至最高处的竹筒正把卤水倾入水槽",
+      "detail_en": "A bamboo scoop tips brine into a trough at the crest of a turning wooden waterwheel.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "bubble",
+      "unit": "salt",
+      "asset": "assets/bubble.mp4",
+      "subject": "蒸发池里鼓起的透明气泡",
+      "edge": "气泡的圆顶映出细小的倒立竹轮",
+      "action": "一线彩色干涉纹在膜面上向下移动",
+      "detail_en": "A band of iridescence slips down a clear bubble in the brine, a tiny upside-down wheel reflected in its dome.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "avocet",
+      "unit": "salt",
+      "asset": "assets/avocet.mp4",
+      "subject": "浅滩上反嘴鹬的黑白肩羽",
+      "edge": "收拢的翅膀在浅粉色水面前画出弧线",
+      "action": "一阵侧风掀起最外一排细羽",
+      "detail_en": "A crosswind lifts the outer feathers along an avocet's folded black and white wing above pink shallows.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "hat",
+      "unit": "salt",
+      "asset": "assets/hat.mp4",
+      "subject": "盐工戴着的宽檐竹笠",
+      "edge": "密织的竹篾沿笠顶向两侧铺开",
+      "action": "一滴汗珠从下缘落入画面下方",
+      "detail_en": "A drop of sweat falls from the lower edge of a salt worker's domed woven bamboo hat.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "rake",
+      "unit": "salt",
+      "asset": "assets/rake.mp4",
+      "subject": "盐池里刮出的白色盐垄",
+      "edge": "颗粒在木耙前堆成洁白的浪头",
+      "action": "木耙推着盐粒在垄顶向前翻滚",
+      "detail_en": "A wooden rake pushes white salt crystals tumbling over the crest of a fresh ridge.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "crystal",
+      "unit": "salt",
+      "asset": "assets/crystal.mp4",
+      "subject": "微距下半透明的盐丘",
+      "edge": "细小方晶堆成起伏的坡面",
+      "action": "一颗棱角分明的晶体滚下向阳坡",
+      "detail_en": "One translucent cubic crystal rolls down the sunlit face of a miniature salt hill in macro view.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "basket",
+      "unit": "salt",
+      "asset": "assets/basket.mp4",
+      "subject": "装满粗盐的柳条背篓",
+      "edge": "柳条篓口从盐粒上方横向拱起",
+      "action": "提带收紧，篓沿轻轻离地",
+      "detail_en": "The straps tighten and lift the curved willow rim of a basket piled with sea salt.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "bridge",
+      "unit": "isle",
+      "asset": "assets/bridge.mp4",
+      "subject": "蓝调时刻的跨海拱桥",
+      "edge": "拱形桥面把两座小岛连在一起",
+      "action": "一辆亮灯的末班车沿桥脊驶过",
+      "detail_en": "At blue hour, the last bus crosses the crest of an arched bridge between two islands with its lights on.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "roof",
+      "unit": "isle",
+      "asset": "assets/roof.mp4",
+      "subject": "临街小铺的青瓦屋面",
+      "edge": "瓦当在拱起的屋脊下方排开",
+      "action": "一滴暮雨从瓦头坠下",
+      "detail_en": "A raindrop falls from a blue tile just below the bowed roofline of an island shop.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "oven",
+      "unit": "isle",
+      "asset": "assets/oven.mp4",
+      "subject": "石砌面包炉的炉门",
+      "edge": "烟熏的红砖拱顶包住暖黄炉膛",
+      "action": "一簇火舌沿拱内壁短暂升起",
+      "detail_en": "A flame flickers up the inner curve of a soot-darkened brick bread oven.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "bun",
+      "unit": "isle",
+      "asset": "assets/bun.mp4",
+      "subject": "刚出炉的海盐圆面包",
+      "edge": "金黄面皮顶端裂出一条细缝",
+      "action": "一撮面粉从左侧筛落在包顶",
+      "detail_en": "A dusting of flour falls from the left onto the cracked golden dome of a sea salt roll.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "tea",
+      "unit": "isle",
+      "asset": "assets/tea.mp4",
+      "subject": "夜茶摊上盛满琥珀色茶汤的小盏",
+      "edge": "微凸液面高出薄瓷边缘",
+      "action": "一滴新茶落下，细波向杯沿展开",
+      "detail_en": "A drop lands in amber tea, sending a ripple across the convex meniscus of a thin porcelain cup.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "drum",
+      "unit": "isle",
+      "asset": "assets/drum.mp4",
+      "subject": "小戏台边绷紧的羊皮鼓",
+      "edge": "一圈黄铜鼓钉沿鼓面上缘排列",
+      "action": "鼓槌触面后弹起，细粉跳离鼓皮",
+      "detail_en": "A stick rebounds from a hide drum, lifting dust just above its curved row of brass tacks.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "parasol",
+      "unit": "isle",
+      "asset": "assets/parasol.mp4",
+      "subject": "戏台侧面旋转的绛红纸伞",
+      "edge": "扇形伞骨从弧面下方放射开来",
+      "action": "一根描金伞骨掠过画面正中",
+      "detail_en": "A gilt rib sweeps across the center of a rotating crimson paper parasol on an island stage.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "lantern",
+      "unit": "isle",
+      "asset": "assets/lantern.mp4",
+      "subject": "巷口的橘红色鱼鳞灯",
+      "edge": "层叠纸鳞沿竹骨灯罩上缘翘起",
+      "action": "海风吹动一排半透明的纸鳞",
+      "detail_en": "A row of translucent paper scales flutters on the orange dome of a bamboo lantern.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "fresnel",
+      "unit": "isle",
+      "asset": "assets/fresnel.mp4",
+      "subject": "岛上灯塔的环形透镜",
+      "edge": "低角度看同心玻璃棱环的上缘",
+      "action": "转动的透镜带着一束金光扫向右侧",
+      "detail_en": "A beam sweeps right across the concentric glass ridges of a rotating lighthouse lens, seen from a low angle.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "porthole",
+      "unit": "isle",
+      "asset": "assets/porthole.mp4",
+      "subject": "返航船上一扇黄铜舷窗",
+      "edge": "旧铜框的顶部衬着深蓝港湾",
+      "action": "码头灯影沿铜框内侧滑过",
+      "detail_en": "A reflection of the quay lights slides along the inner arc of a weathered brass porthole against the blue harbor.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    },
+    {
+      "id": "moon",
+      "unit": "isle",
+      "asset": "assets/moon.mp4",
+      "subject": "越过暗礁的月色近景",
+      "edge": "黑色礁石弧顶托着一线银白浪沫",
+      "action": "浪沫从礁顶滑落，露出湿亮的石面",
+      "detail_en": "Silver foam slides off the crest of a black reef in moonlight, revealing a wet curve of stone.",
+      "source": "原创虚构分镜，视频文件名为占位，须另备素材"
+    }
+  ],
+  "shots": [
+    {
+      "scene": "ferry",
+      "frames": 42
+    },
+    {
+      "scene": "breaker",
+      "weight": 23
+    },
+    {
+      "scene": "limpet",
+      "weight": 17
+    },
+    {
+      "scene": "buoy",
+      "weight": 14
+    },
+    {
+      "scene": "bell",
+      "weight": 14
+    },
+    {
+      "scene": "net",
+      "weight": 13
+    },
+    {
+      "scene": "mackerel",
+      "weight": 12
+    },
+    {
+      "scene": "crab",
+      "weight": 12
+    },
+    {
+      "scene": "scale",
+      "weight": 10
+    },
+    {
+      "scene": "broth",
+      "weight": 11
+    },
+    {
+      "scene": "rib",
+      "weight": 11
+    },
+    {
+      "scene": "shaving",
+      "weight": 11
+    },
+    {
+      "scene": "varnish",
+      "weight": 10
+    },
+    {
+      "scene": "hawser",
+      "weight": 9
+    },
+    {
+      "scene": "sheave",
+      "weight": 8
+    },
+    {
+      "scene": "stitch",
+      "weight": 9
+    },
+    {
+      "scene": "sail",
+      "weight": 8
+    },
+    {
+      "scene": "inlet",
+      "weight": 9
+    },
+    {
+      "scene": "sluice",
+      "weight": 9
+    },
+    {
+      "scene": "wheel",
+      "weight": 7
+    },
+    {
+      "scene": "bubble",
+      "weight": 8
+    },
+    {
+      "scene": "avocet",
+      "weight": 7
+    },
+    {
+      "scene": "hat",
+      "weight": 7
+    },
+    {
+      "scene": "rake",
+      "weight": 7
+    },
+    {
+      "scene": "crystal",
+      "weight": 6
+    },
+    {
+      "scene": "basket",
+      "weight": 7
+    },
+    {
+      "scene": "bridge",
+      "weight": 7
+    },
+    {
+      "scene": "roof",
+      "weight": 6
+    },
+    {
+      "scene": "oven",
+      "weight": 6
+    },
+    {
+      "scene": "bun",
+      "weight": 6
+    },
+    {
+      "scene": "tea",
+      "weight": 6
+    },
+    {
+      "scene": "drum",
+      "weight": 5
+    },
+    {
+      "scene": "parasol",
+      "weight": 5
+    },
+    {
+      "scene": "lantern",
+      "weight": 5
+    },
+    {
+      "scene": "fresnel",
+      "weight": 5
+    },
+    {
+      "scene": "porthole",
+      "weight": 5
+    },
+    {
+      "scene": "moon",
+      "weight": 6
+    },
+    {
+      "scene": "ferry",
+      "frames": 103
+    }
+  ],
+  "titles": [
+    {
+      "start": 5,
+      "end": 42,
+      "text": "潮生港",
+      "sub": "CHAOSHENG HARBOR",
+      "seal": "潮",
+      "size": 0.105
+    },
+    {
+      "start": 42,
+      "end": 99,
+      "text": "潮声上岸",
+      "sub": "THE TIDE COMES ASHORE",
+      "style": "arc",
+      "size": 0.066
+    },
+    {
+      "start": 99,
+      "end": 177,
+      "text": "鱼市醒了",
+      "sub": "THE MARKET WAKES",
+      "style": "arc",
+      "size": 0.071
+    },
+    {
+      "start": 177,
+      "end": 250,
+      "text": "风穿过针眼",
+      "sub": "WIND THROUGH A NEEDLE’S EYE",
+      "style": "arc",
+      "size": 0.076
+    },
+    {
+      "start": 250,
+      "end": 326,
+      "text": "日光结成盐",
+      "sub": "SUNLIGHT TURNS TO SALT",
+      "style": "arc",
+      "size": 0.081
+    },
+    {
+      "start": 326,
+      "end": 399,
+      "text": "岛上亮了灯",
+      "sub": "THE ISLAND LIGHTS UP",
+      "style": "arc",
+      "size": 0.086
+    },
+    {
+      "start": 413,
+      "end": 491,
+      "text": "乘潮归来",
+      "sub": "RIDE THE TIDE HOME",
+      "accent": "归",
+      "size": 0.096
+    }
+  ]
+}

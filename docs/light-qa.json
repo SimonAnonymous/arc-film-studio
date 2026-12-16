@@ -1,0 +1,102 @@
+{
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "frames": 384,
+  "expected_frames": 384,
+  "fps": "24/1",
+  "container_seconds": 16.0,
+  "expected_fps": 24,
+  "timestamp_mismatches": 0,
+  "video": {
+    "codec_name": "h264",
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "avg_frame_rate": "24/1",
+    "time_base": "1/12288",
+    "start_time": "0.000000",
+    "duration": "16.000000",
+    "disposition": {
+      "attached_pic": 0
+    }
+  },
+  "audio": {
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "48000",
+    "channels": 2,
+    "avg_frame_rate": "0/0",
+    "time_base": "1/48000",
+    "start_time": "0.000000",
+    "duration": "16.000000",
+    "disposition": {
+      "attached_pic": 0
+    }
+  },
+  "shots": [
+    {
+      "number": 1,
+      "id": "orbit",
+      "start": 0,
+      "end": 48,
+      "cut_mae": null,
+      "within_mae": 0.357
+    },
+    {
+      "number": 2,
+      "id": "sea",
+      "start": 48,
+      "end": 84,
+      "cut_mae": 47.279,
+      "within_mae": 1.263
+    },
+    {
+      "number": 3,
+      "id": "metal",
+      "start": 84,
+      "end": 120,
+      "cut_mae": 73.392,
+      "within_mae": 1.692
+    },
+    {
+      "number": 4,
+      "id": "film",
+      "start": 120,
+      "end": 180,
+      "cut_mae": 66.271,
+      "within_mae": 0.997
+    },
+    {
+      "number": 5,
+      "id": "wind",
+      "start": 180,
+      "end": 276,
+      "cut_mae": 114.128,
+      "within_mae": 0.848
+    },
+    {
+      "number": 6,
+      "id": "shadow",
+      "start": 276,
+      "end": 324,
+      "cut_mae": 124.831,
+      "within_mae": 1.152
+    },
+    {
+      "number": 7,
+      "id": "orbit",
+      "start": 324,
+      "end": 384,
+      "cut_mae": 28.638,
+      "within_mae": 0.288
+    }
+  ],
+  "near_black_frames": [],
+  "sample_size": [
+    288,
+    162
+  ],
+  "loop_mae": 0.481,
+  "review": "MAE uses RGB levels 0–255. Check motion, cuts, titles, sound and loop by eye and ear."
+}

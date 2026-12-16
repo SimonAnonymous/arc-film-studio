@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arc Film Studio · 弧光短片"
+  short_description: "规划圆弧匹配分镜，混剪视频和静帧，生成双语字幕并检查首尾循环"
+  default_prompt: "使用 $arc-film-studio 帮我制作一支有连续弧线和首尾回环的短片，先给出可检查的分镜与时间线。"

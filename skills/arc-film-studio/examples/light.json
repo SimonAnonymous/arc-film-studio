@@ -1,0 +1,58 @@
+{
+  "title": "循光 · In the Wake of Light",
+  "fps": 24, "seconds": 16, "loop": true, "grain": 1.25,
+  "scenes": [
+    {
+      "id": "orbit", "study": "dawn",
+      "subject": "暗蓝行星的晨线", "edge": "地平线微微向上拱起",
+      "action": "一束金光越过地平线", "source": "原创程序着色 · dawn",
+      "detail_en": "A gold sun rises above the deep blue limb of a planet."
+    },
+    {
+      "id": "sea", "study": "tide",
+      "subject": "青蓝海水的剖面", "edge": "波峰连成通透的边缘",
+      "action": "气泡沿折射的光柱上浮", "source": "原创程序着色 · tide",
+      "detail_en": "Air bubbles rise through refracted blue light under a convex wave."
+    },
+    {
+      "id": "metal", "study": "copper",
+      "subject": "一枚车削铜盘", "edge": "铜盘外圈衔接水面",
+      "action": "暖色光斑滑过细密的铜纹", "source": "原创程序着色 · copper",
+      "detail_en": "A warm reflection glides over the machined rim of a copper disc."
+    },
+    {
+      "id": "film", "study": "glass",
+      "subject": "流动的透明薄膜", "edge": "膜的表面被张力撑起",
+      "action": "干涉色沿薄膜的纹理迁移", "source": "原创程序着色 · glass",
+      "detail_en": "Interference colors drift over a translucent film held by surface tension."
+    },
+    {
+      "id": "wind", "study": "dunes",
+      "subject": "逆光下的沙丘", "edge": "背风坡从脊线向右舒展",
+      "action": "细沙随风越过顶部", "source": "原创程序着色 · dunes",
+      "detail_en": "Fine grains cross the bright crest of a dune in a steady breeze."
+    },
+    {
+      "id": "shadow", "study": "eclipse",
+      "subject": "日食的暗面", "edge": "暗面边缘浮现一线日冕",
+      "action": "一颗亮点沿日冕滑行", "source": "原创程序着色 · eclipse",
+      "detail_en": "A bead of sunlight travels along the edge of an eclipse."
+    }
+  ],
+  "shots": [
+    {"scene": "orbit", "frames": 48},
+    {"scene": "sea", "frames": 36},
+    {"scene": "metal", "frames": 36},
+    {"scene": "film", "frames": 60},
+    {"scene": "wind", "frames": 96},
+    {"scene": "shadow", "frames": 48},
+    {"scene": "orbit", "frames": 60}
+  ],
+  "titles": [
+    {"start": 5, "end": 48, "text": "循光", "sub": "IN THE WAKE OF LIGHT", "size": 0.110, "seal": "弧光"},
+    {"start": 48, "end": 120, "text": "穿过潮汐", "sub": "ACROSS THE TIDE", "style": "arc", "size": 0.067},
+    {"start": 120, "end": 180, "text": "折成万色", "sub": "A THOUSAND HUES", "style": "arc", "size": 0.076},
+    {"start": 184, "end": 263, "text": "落在一粒沙上", "sub": "ON A GRAIN OF SAND", "accent": "沙", "color": "ink", "style": "arc", "size": 0.084},
+    {"start": 329, "end": 376, "text": "天又亮了", "sub": "DAY BREAKS AGAIN", "size": 0.084}
+  ]
+}
